@@ -1,0 +1,129 @@
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.seperate {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.whole{
+    aspect-ratio: 3/4;
+    height: 80vh;
+    padding: 0%;
+    
+}
+body{
+    color: white;
+    font-family: "Arial";
+    margin: 0;
+}
+.header-container{
+    background-color: black;
+    padding: 5px 50px 20px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.textblock h1{
+    font-family: "Bebas Neue";
+    font-size: 12.9rem;
+    margin: 2px;
+    margin-bottom: -50px;
+}
+.textblock .pub{
+    font-size: 1rem;
+    margin: 0;
+    padding-left: 1%;
+}
+.line{
+    flex: 1;
+    height: 5px;
+  background: rgb(255, 255, 255);
+}
+.b{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.sides{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.sides .ny{
+    margin: 0.5;
+    font-size: 1.1rem;
+}
+.sides .plan{
+    font-size: 1.3rem;
+}
+.content{
+    background-image:
+    linear-gradient(
+        rgba(78, 75, 75, 0.5),
+        rgba(78, 75, 75,0.5)
+    ), url("sunrise.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 10px 50px;
+    height: 75vh;
+}
+.sections{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-size: 1.1rem;
+}
+.sections > * {
+    flex: 1;
+    padding: 1rem;
+    border: 1px ;
+}
+.bottom-layout{
+    display: flex;
+    align-items: center;
+    gap: 350px;
+    padding-top: 40%;
+}
+.bottom-texts .gratitude{
+    font-size: 3rem;
+    margin: 0;
+}
+.bottom-texts .february{
+    font-size: 1rem;
+    margin: 0;
+}
+.circle{
+    width: 240px;
+    height: 120px;
+    border-radius: 50%;
+    background: orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.free{
+    color: black;
+    font-weight: bolder;
+    font-size: 2rem;
+}
+.love{
+    font-family: 'Brush Script MT', 'Brush Script Std', cursive;
+}
+.growth{
+    font-family: 'Brush Script MT', 'Brush Script Std', cursive;
+}
+@media (max-height: 700px){
+    .seperate{
+        width: 95vw;
+    }
+    h1{
+        font-size: clamp(1.8rem, 6vw, 3rem);
+    }
+}
